@@ -1,32 +1,63 @@
-<div id="header" align="center">
-  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100"/>
-</div>
-
 <h1 align="center">Hi 👋, I'm Burnaviour</h1>
-<h3 align="center">A passionate Full-Stack developer from Pakistan</h3>
+<h3 align="center">Full-stack developer in Germany. I build Fortnite tools, Python developer tools, AI apps and Odoo modules.</h3>
 
----
-[![](https://visitcount.itsvg.in/api?id=Burnaviour&icon=0&color=0)](https://visitcount.itsvg.in)
+<p align="center">
+  <a href="https://burnaviour.dev"><img src="https://img.shields.io/badge/burnaviour.dev-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://youtube.com/@burnaviour"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
+  <a href="https://www.linkedin.com/in/muhammad-muzafar-78147b213/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://www.facebook.com/BurnaviourYT/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
+</p>
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://www.facebook.com/BurnaviourYT/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-muzafar-78147b213/) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@burnaviour) <img src="https://komarev.com/ghpvc/?username=Burnaviour&style=flat-square&color=blue" alt=""/>
+## 🚀 Featured projects
 
+### [burnaviour.dev](https://burnaviour.dev)
+A free Fortnite companion site without ads: today's item shop, an island map with every chest, a sprite tracker, loot pool, guides and wishlists.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=azure-devops&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Shell Script](https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23000000.svg?style=for-the-badge&logo=npm&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Couchbase](https://img.shields.io/badge/Couchbase-EA2328?style=for-the-badge&logo=couchbase&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
+### [Squadglot](https://burnaviour.dev/squadglot/)
+A Windows app that shows what your teammates say in game voice chat as live subtitles in your language, over the game. It supports 36 languages. [Download](https://github.com/Burnaviour/squadglot-download/releases/latest)
 
+### [wiringmap](https://github.com/Burnaviour/wiringmap)
+[![PyPI](https://img.shields.io/pypi/v/wiringmap)](https://pypi.org/project/wiringmap/)
 
+Turns any Python project into an interactive, offline map: what every file uses, what uses it, and what breaks if you change it. Try it inside a project with `uvx wiringmap build . --open`.
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Burnaviour&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Burnaviour&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Burnaviour&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<a href="https://github.com/Burnaviour/wiringmap"><img src="https://raw.githubusercontent.com/Burnaviour/wiringmap/HEAD/docs/images/demo.gif" alt="wiringmap exploring a Python project" width="700"></a>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+### [Chest Tracker](https://github.com/Burnaviour/chest-tracker)
+[![Downloads](https://img.shields.io/github/downloads/Burnaviour/chest-tracker/total?label=downloads&color=7c3aed)](https://github.com/Burnaviour/chest-tracker/releases/latest)
 
+A free Windows app in C# that counts your Fortnite chests from saved replays and shows your Treasure Hunt odds. It never touches the game itself.
 
+### [Bayan-ul-Quran](https://burnaviour.github.io/bayan-ul-quran/)
+A web player and downloader for Dr. Israr Ahmad's 108-episode series, with search across all 114 Surahs. [Code](https://github.com/Burnaviour/bayan-ul-quran)
 
+## 🧩 Odoo
 
+| Project | What it does |
+|---|---|
+| [ISP management](https://github.com/Burnaviour/FTTH-ISP-odoo-module) | Runs an internet provider from Odoo: FreeRADIUS users, packages, network servers and live dashboards |
+| [Scanner integration](https://github.com/Burnaviour/scanner-integration-odoo) | Scans from network scanners to PDF, directly inside Odoo |
+| [Email attachment preview](https://github.com/Burnaviour/email_file_preview_module) | Opens email attachments in Odoo without downloading them |
+| [Sales dashboard](https://github.com/Burnaviour/odoo-semi-annual-sales-dashboard) | Charts six months of sales for every product |
 
+## 🔬 More projects
 
+- [RAG-Project](https://github.com/Burnaviour/RAG-Project): chatbots and AI workflows built with LangGraph
+- [BurnFit](https://github.com/Burnaviour/BurnFit_APP): a calorie and weight tracking app in React Native and TypeScript
+- [ElectricLedger](https://github.com/Burnaviour/electricledgerapp): electricity transaction records on Hyperledger Fabric, with React and Node.js
+
+[See all repositories →](https://github.com/Burnaviour?tab=repositories)
+
+## 💻 Tech stack
+
+**Languages:** Python, TypeScript, JavaScript, C#, C, Dart, Shell, HTML, CSS<br>
+**Web and mobile:** React, React Native, Node.js, Django, Flutter, Bootstrap<br>
+**Business software:** Odoo, OWL.js<br>
+**AI and data:** LangGraph, scikit-learn, MySQL, PostgreSQL, Couchbase<br>
+**Cloud and delivery:** Google Cloud, Azure, Netlify, Heroku, Jenkins
+
+## 📊 GitHub activity
+
+![GitHub contribution streak](https://streak-stats.demolab.com/?user=Burnaviour&theme=dark)
+
+![Profile views](https://komarev.com/ghpvc/?username=Burnaviour&style=flat-square&color=7c3aed)
